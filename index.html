@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#251b16">
+<title>The Museum of the Kodak Moment</title>
+<link rel="stylesheet" href="museum.css">
+<script src="museum.js" defer></script>
+</head>
+<body>
+<header class="mast"><a href="#lobby" class="brand">Museum of the Kodak Moment</a><small>IOE 421 · PPP 3 · Team JAAM</small></header>
+<main>
+<section id="lobby" class="active">
+  <div class="hero">
+    <div><h1 tabindex="-1">The Museum of<br>the Kodak Moment</h1><p class="intro">A short tour of Kodak’s shift from film to commercial printing.</p><a class="button primary" href="#culture">Start the tour <span aria-hidden="true">→</span></a></div>
+    <figure><img src="film.jpg" alt="Kodak Portra film canisters and a strip of film"><figcaption>Kodak Portra film · <a href="https://www.lensfayre.com/all-film-cameras/p/kodak-m35-multiple-colours">LensFayre</a></figcaption></figure>
+  </div>
+  <nav aria-label="Choose an exhibit" class="directory"><h2>Choose an exhibit</h2><div class="tickets">
+    <a href="#culture"><b>The Film Counter</b><span>Culture before and after the pivot</span></a>
+    <a href="#ethics"><b>The Boardroom Drawer</b><span>Who bore the cost of change?</span></a>
+    <a href="#change"><b>The Darkroom</b><span>How Kodak managed the transition</span></a>
+    <a href="#advice"><b>The Gift Shop</b><span>A postcard to Kodak’s leadership</span></a>
+    <a href="#team"><b>Behind the Exhibit</b><span>How Team JAAM worked</span></a>
+  </div></nav>
+</section>
+<div id="tour" hidden>
+  <nav class="tourbar" aria-label="Tour navigation"><a href="#lobby">← Museum lobby</a><div id="progress" aria-label="Exhibit progress"></div></nav>
+  <section id="culture" hidden>
+    <div class="exhibit-head"><div><p class="eyebrow">The Film Counter</p><h1 tabindex="-1">What Kodak valued</h1><p class="intro">The Brownie camera put photography within reach of more people. After restructuring, Kodak used its imaging and materials expertise to help businesses print at scale.</p></div><figure><img src="brownie.jpg" alt="A Kodak Brownie box camera next to its original packaging"><figcaption>Kodak Brownie camera · <a href="https://www.eastman.org/collection-highlights-technology">George Eastman Museum</a></figcaption></figure></div>
+    <figure class="diagram"><img src="culture.png" alt="Schein’s culture triangles compare Kodak’s artifacts, values and beliefs, and basic assumptions before and after the pivot." aria-describedby="culture-detail"></figure>
+    <details id="culture-detail"><summary>Read the three levels</summary><dl><dt>Visible Artifacts</dt><dd>Yellow film boxes and “Kodak Moment” ads gave way to a business centered on printing presses and plates.</dd><dt>Values &amp; Beliefs</dt><dd>Kodak emphasized making photography easy and preserving memories in the film era. After the pivot, it emphasized helping businesses print efficiently and at high quality.</dd><dt>Basic Assumptions</dt><dd>The film business relied on repeat purchases and processing. The new strategy assumed Kodak could use its expertise in imaging and materials to solve production problems for business customers.</dd></dl></details>
+  </section>
+  <section id="ethics" hidden>
+    <div class="exhibit-head"><div><p class="eyebrow">The Boardroom Drawer</p><h1 tabindex="-1">Who paid for the turnaround?</h1><p class="intro">Two decisions from Kodak’s bankruptcy show what the turnaround meant for retirees and the Rochester community.</p></div><figure><img src="park.jpg" alt="Aerial view of Kodak’s Eastman Business Park in Rochester"><figcaption>Eastman Business Park · <a href="https://www.kodak.com/en/company/press-release/isopropyl-alcohol-hand-sanitizer/">Kodak</a></figcaption></figure></div>
+    <div class="files">
+      <details><summary><span>2012</span> Ending retiree benefits</summary><p>Kodak reached a bankruptcy settlement that ended its obligations to provide certain retiree benefits. The agreement reduced liabilities during reorganization, while retirees lost benefits they had expected to keep.</p><p><strong>Utilitarianism</strong> weighs the benefits of keeping the business viable against the harm to retirees. <strong>Duty-based ethics</strong> asks what Kodak owed people who had relied on its promises.</p><a href="https://www.sec.gov/Archives/edgar/data/31235/000003123512000107/settlementagreement_11092012.htm">Read the settlement ↗</a></details>
+      <details><summary><span>2014</span> Funding environmental cleanup</summary><p>Kodak committed $49 million to a cleanup trust for Eastman Business Park and the Genesee River. That commitment supported public health and gave Kodak liability protection tied to completing the required work.</p><p><strong>Distributive justice</strong> asks how cleanup costs should be shared. Kodak funded the first $49 million, and New York State agreed to cover part of the costs above that amount.</p><a href="https://www.epa.gov/enforcement/case-summary-bankruptcy-settlements-reached-eastman-kodak-company-worth-49-million">Read the EPA case summary ↗</a></details>
+    </div>
+    <p class="note">These ethical frameworks explain how Team JAAM evaluates the decisions.</p>
+  </section>
+  <section id="change" hidden>
+    <div class="exhibit-head"><div><p class="eyebrow">The Darkroom</p><h1 tabindex="-1">How Kodak handled change</h1><p class="intro">Kodak had early digital technology. The harder task was replacing the profits it earned from selling and processing film.</p></div><figure><img src="sasson.jpg" alt="Kodak engineer Steve Sasson holding his prototype digital camera"><figcaption>Steve Sasson and his prototype · <a href="https://petapixel.com/how-steve-sasson-invented-the-digital-camera/">PetaPixel</a></figcaption></figure></div>
+    <ol class="timeline"><li><strong>Film era</strong><p>Repeat film purchases and photo processing supported Kodak’s consumer business.</p></li><li><strong>Digital transition</strong><p>Kodak developed digital technology and pursued digital imaging. Those efforts fell short of replacing the economics of its film business before it filed for Chapter 11 in 2012.</p></li><li><strong>2013 restructuring</strong><p>Kodak exited Chapter 11 after shedding legacy costs and focusing on a defined market in commercial imaging, including printing and packaging.</p></li></ol>
+    <aside><strong>Our verdict</strong><p>Kodak was slow to change how it made money. Its formal restructuring plan was more successful at giving the company a clear market and a path out of bankruptcy.</p><a href="https://www.sec.gov/Archives/edgar/data/31235/000119312513438254/d613176d10q.htm">Read Kodak’s restructuring overview ↗</a></aside>
+  </section>
+  <section id="advice" hidden>
+    <div class="exhibit-head"><div><p class="eyebrow">The Gift Shop</p><h1 tabindex="-1">A postcard to Kodak</h1><p class="intro">What we’d ask Kodak to do before the next big change.</p></div><figure><img src="press.jpg" alt="Kodak Prosper 7000 Turbo commercial printing press"><figcaption>Kodak Prosper press · <a href="https://www.kodak.com/en/print/page/hunkeler-press-kit/">Kodak</a></figcaption></figure></div>
+    <div class="postcard"><div><h2>Dear Kodak leadership,</h2><p>Give teams testing new businesses their own budget. Look for repeat orders and healthy margins so a promising idea can earn investment while the core business is still profitable.</p><p>Meet with workers and retirees early in any restructuring. Explain who will bear the costs, and set aside money for transition support.</p><p>Team JAAM</p></div><div class="address"><p>To Kodak leadership<br>Rochester, New York</p></div></div>
+  </section>
+  <section id="team" hidden>
+    <div class="exhibit-head"><div><p class="eyebrow">Behind the Exhibit</p><h1 tabindex="-1">How Team JAAM worked</h1><p class="intro">We’ve worked on the same Kodak case across three PPP assignments, carrying our earlier analysis into this exhibit.</p></div><figure><img src="tower.jpg" alt="Kodak Tower in Rochester, New York"><figcaption>Kodak Tower · <a href="https://ericwhitlock.com/properties/343-state-street-rochester-ny-14650-us">Eric Whitlock</a></figcaption></figure></div>
+    <ol class="stages" aria-label="Tuckman model"><li>Forming</li><li>Storming</li><li>Norming</li><li aria-current="step">Performing</li><li>Adjourning</li></ol>
+    <aside><strong>Our team is in the Performing stage</strong><p>In PPP 2, we used a two-speaker podcast and a written report to explain Kodak’s structure and purpose. In PPP 3, we built on that shared case to connect culture, ethics, and change management without needing to meet in person.</p></aside>
+  </section>
+  <div class="controls"><a id="prev" class="button secondary" href="#lobby"></a><a id="next" class="button primary" href="#ethics"></a></div>
+</div>
+</main>
+<footer><span>Team JAAM · University of Michigan</span><details><summary>Sources and photo credits</summary><ul><li><a href="https://www.kodak.com/en/company/page/photography-history/">Kodak’s photography history</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/31235/000119312513355259/d592194dex991.htm">Kodak’s 2013 announcement on emerging from Chapter 11</a></li><li>IOE 421 Organizational Culture lecture for Schein’s organizational culture levels.</li><li>Photo credits and additional primary sources appear beside each exhibit.</li></ul></details></footer>
+</body>
+</html>
